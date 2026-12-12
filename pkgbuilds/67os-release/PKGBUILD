@@ -1,0 +1,15 @@
+pkgname=67os-release
+pkgver=1.0
+pkgrel=1
+pkgdesc='67OS system identification files'
+url='https://github.com/zcharka/67repo'
+arch=('any')
+license=('GPL3')
+conflicts=('arcos-release')
+
+package() {
+    install -Dm644 "${startdir}/root/usr/lib/os-release" "${pkgdir}/usr/lib/os-release"
+    install -d "${pkgdir}/etc"
+    ln -s ../usr/lib/os-release "${pkgdir}/etc/os-release"
+    install -Dm644 "${startdir}/root/usr/share/icons/hicolor/scalable/apps/67os-logo.svg" "${pkgdir}/usr/share/icons/hicolor/scalable/apps/67os-logo.svg"
+}
