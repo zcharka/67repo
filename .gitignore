@@ -1,0 +1,4 @@
+# Nie śledź zawartości katalogów pkgbuilds
+pkgbuilds/
+**/pkgbuilds/
+/x86_64/microsoft-edge-stable-bin-159.0.4402.55-1-x86_64.pkg.tar.zst
