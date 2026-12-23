@@ -1,0 +1,13 @@
+NAME="67OS"
+PRETTY_NAME="67OS"
+ID=67os
+ID_LIKE=arch
+BUILD_ID=rolling
+VERSION_ID="preview"
+ANSI_COLOR="38;2;23;147;209"
+HOME_URL="https://github.com/zcharka/67OS"
+DOCUMENTATION_URL="https://github.com/zcharka/67OS"
+SUPPORT_URL="https://bbs.archlinux.org/"
+BUG_REPORT_URL="https://github.com/zcharka/67OSissues"
+PRIVACY_POLICY_URL="https://terms.archlinux.org/docs/privacy-policy/"
+LOGO=archlinux-logo
