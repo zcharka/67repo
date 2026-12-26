@@ -1,6 +1,6 @@
 pkgname=67os-release
-pkgver=1.0
-pkgrel=2
+pkgver=preview
+pkgrel=1
 pkgdesc='67OS system identification files'
 url='https://github.com/zcharka/67repo'
 arch=('any')
