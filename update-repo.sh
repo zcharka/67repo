@@ -12,8 +12,13 @@ if [ -z "$msg" ]; then
     exit 1
 fi
 
-# zwykłe pliki zamiast dowiązań (przed commitem)
 cd x86_64
+
+# baza od nowa ze wszystkich paczek
+rm -f 67repo.db* 67repo.files*
+repo-add -p 67repo.db.tar.gz *.pkg.tar.zst
+
+# zwykłe pliki zamiast dowiązań (przed commitem)
 for f in db files; do
     rm -f "67repo.$f"
     cp "67repo.$f.tar.gz" "67repo.$f"
